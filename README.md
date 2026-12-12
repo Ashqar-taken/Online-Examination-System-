@@ -1,7 +1,8 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+
+### Reg No: 212224240018
+### Name: Ashqar Ahamed S T
+### Date: 12.12.2026
 
 
 # AIM:
@@ -39,6 +40,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="1102" height="957" alt="Usecase" src="https://github.com/user-attachments/assets/3625f0ed-15bf-49ef-82ee-cdf1a771cbe1" />
 
 
 
@@ -57,6 +59,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1121" height="733" alt="Class" src="https://github.com/user-attachments/assets/74ccc3ed-f10f-40da-aeea-77c2c5761578" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -66,6 +69,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="863" height="745" alt="communication" src="https://github.com/user-attachments/assets/4f8509df-0462-4288-8c43-abd6f8a0edc6" />
 
 
 # PACKAGE DIAGRAM:
@@ -77,6 +81,7 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
+<img width="1172" height="897" alt="Package" src="https://github.com/user-attachments/assets/8cf7eb09-84d8-4cc1-a3e4-63278213f1c4" />
 
 
 
@@ -96,6 +101,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="587" height="936" alt="Activity" src="https://github.com/user-attachments/assets/071e27bb-b933-4930-bdbb-a33ee5538faa" />
 
 
 
@@ -117,6 +123,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="857" height="735" alt="Sequence" src="https://github.com/user-attachments/assets/6f4b2434-2468-4735-8645-6930ddf862cd" />
 
 
 
